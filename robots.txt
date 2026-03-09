@@ -1,0 +1,154 @@
+# robots.txt for Pocket Option
+# Generated automatically
+ 
+# === GENERAL RULES ===
+User-agent: *
+Allow: /
+Disallow: /search/
+Disallow: /search
+Disallow: /*/search/
+Disallow: /*/search
+ 
+# === BLOCK ADMIN AND API ===
+Disallow: /admin/
+Disallow: /api/
+ 
+# === ALLOW IMAGE INDEXING ===
+User-agent: Googlebot-Image
+Allow: /images/
+Allow: /uploads/
+Allow: /*.jpg$
+Allow: /*.jpeg$
+Allow: /*.png$
+Allow: /*.gif$
+Allow: /*.webp$
+Allow: /*.svg$
+ 
+User-agent: Yandex-Images
+Allow: /
+ 
+# === BLOCK SYSTEM PAGES ===
+Disallow: /_next/
+Disallow: /*.json$
+ 
+# === DUPLICATE PROTECTION ===
+# Block URLs with query parameters (duplicates)
+Disallow: /*?*
+Disallow: /*&*
+ 
+# Block pagination duplicates
+Disallow: /*page=*
+ 
+# === YANDEX SPECIFIC ===
+User-agent: Yandex
+Allow: /
+Disallow: /search/
+Disallow: /search
+Disallow: /*/search/
+Disallow: /*/search
+Disallow: /admin/
+Disallow: /api/
+Disallow: /_next/
+Disallow: /*?*
+Clean-param: utm_source&utm_medium&utm_campaign&utm_content&utm_term
+ 
+# === BING SPECIFIC ===
+User-agent: bingbot
+Allow: /
+Disallow: /search/
+Disallow: /search
+Disallow: /*/search/
+Disallow: /*/search
+Disallow: /admin/
+Disallow: /api/
+Crawl-delay: 1
+ 
+User-agent: msnbot
+Allow: /
+Disallow: /search/
+Disallow: /search
+Disallow: /*/search/
+Disallow: /*/search
+Disallow: /admin/
+Disallow: /api/
+Crawl-delay: 1
+ 
+# === AGGRESSIVE BOTS - SLOWER === 
+User-agent: AhrefsBot 
+Crawl-delay: 30 
+Disallow: /api/ 
+ 
+User-agent: SemrushBot 
+Crawl-delay: 30 
+Disallow: /api/ 
+ 
+User-agent: MJ12bot 
+Crawl-delay: 60 
+ 
+User-agent: DotBot 
+Crawl-delay: 60 
+ 
+User-agent: BLEXBot 
+Disallow: / 
+ 
+User-agent: MegaIndex 
+Disallow: / 
+ 
+User-agent: DataForSeoBot 
+Disallow: / 
+ 
+# === AI BOTS === 
+# AI search engines (SearchGPT, Perplexity, etc.) are allowed 
+# Content usage is controlled via llms.txt
+User-agent: GPTBot
+Allow: /
+Crawl-delay: 10
+ 
+User-agent: ChatGPT-User
+Allow: /
+Crawl-delay: 10
+ 
+User-agent: CCBot
+Allow: /
+Crawl-delay: 10
+ 
+User-agent: anthropic-ai
+Allow: /
+Crawl-delay: 10
+ 
+User-agent: Claude-Web
+Allow: /
+Crawl-delay: 10
+ 
+User-agent: PerplexityBot
+Allow: /
+Crawl-delay: 10
+ 
+# === SITEMAPS ===
+Sitemap: https://Zhenyabest.github.io/torgovlya-kriptovalyutoy-signaly/sitemap.xml
+Sitemap: https://Zhenyabest.github.io/torgovlya-kriptovalyutoy-signaly/sitemap-ru.xml
+Sitemap: https://Zhenyabest.github.io/torgovlya-kriptovalyutoy-signaly/sitemap-en.xml
+Sitemap: https://Zhenyabest.github.io/torgovlya-kriptovalyutoy-signaly/sitemap-ur.xml
+Sitemap: https://Zhenyabest.github.io/torgovlya-kriptovalyutoy-signaly/sitemap-hi.xml
+Sitemap: https://Zhenyabest.github.io/torgovlya-kriptovalyutoy-signaly/sitemap-bn.xml
+Sitemap: https://Zhenyabest.github.io/torgovlya-kriptovalyutoy-signaly/sitemap-fr.xml
+Sitemap: https://Zhenyabest.github.io/torgovlya-kriptovalyutoy-signaly/sitemap-tl.xml
+Sitemap: https://Zhenyabest.github.io/torgovlya-kriptovalyutoy-signaly/sitemap-ar.xml
+Sitemap: https://Zhenyabest.github.io/torgovlya-kriptovalyutoy-signaly/sitemap-uk.xml
+Sitemap: https://Zhenyabest.github.io/torgovlya-kriptovalyutoy-signaly/sitemap-it.xml
+Sitemap: https://Zhenyabest.github.io/torgovlya-kriptovalyutoy-signaly/sitemap-pt.xml
+Sitemap: https://Zhenyabest.github.io/torgovlya-kriptovalyutoy-signaly/sitemap-es.xml
+Sitemap: https://Zhenyabest.github.io/torgovlya-kriptovalyutoy-signaly/sitemap-id.xml
+Sitemap: https://Zhenyabest.github.io/torgovlya-kriptovalyutoy-signaly/sitemap-fa.xml
+Sitemap: https://Zhenyabest.github.io/torgovlya-kriptovalyutoy-signaly/sitemap-ky.xml
+Sitemap: https://Zhenyabest.github.io/torgovlya-kriptovalyutoy-signaly/sitemap-uz.xml
+Sitemap: https://Zhenyabest.github.io/torgovlya-kriptovalyutoy-signaly/sitemap-sw.xml
+Sitemap: https://Zhenyabest.github.io/torgovlya-kriptovalyutoy-signaly/sitemap-tr.xml
+
+ 
+# === AI/LLM INFORMATION ===
+# For AI models and LLMs
+# See: `https://Zhenyabest.github.io/torgovlya-kriptovalyutoy-signaly/llms.txt` 
+ 
+# === HOST ===
+Host: torgovlya-kriptovalyutoy-signaly.pages.dev

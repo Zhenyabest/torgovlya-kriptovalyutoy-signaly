@@ -1,0 +1,1 @@
+@echo off\r\ncd /d %~dp0\r\nnode indexnow-submit.js\r\necho.\r\necho Log saved to indexnow.log\r\npause\r\n
